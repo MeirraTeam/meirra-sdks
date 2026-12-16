@@ -1,0 +1,36 @@
+{
+  "name": "meirra",
+  "version": "1.14.0",
+  "description": "The official Meirra command line: one command per Meirra API operation, JSON out.",
+  "license": "MIT",
+  "homepage": "https://api.meirra.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeirraTeam/meirra-sdks.git",
+    "directory": "cli"
+  },
+  "bin": {
+    "meirra": "dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "meirra-sdk": "1.14.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

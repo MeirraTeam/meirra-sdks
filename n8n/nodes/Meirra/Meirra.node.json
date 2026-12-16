@@ -1,0 +1,21 @@
+{
+  "node": "n8n-nodes-meirra.meirra",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Marketing & Content",
+    "Sales"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://api.meirra.com/developers"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://api.meirra.com/developers"
+      }
+    ]
+  }
+}

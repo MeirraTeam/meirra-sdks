@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-meirra",
+  "version": "1.14.0",
+  "description": "Meirra is a lead generation and SEO platform that finds, verifies and enriches business contacts and checks how websites rank and perform.",
+  "keywords": [
+    "n8n-community-node-package",
+    "meirra",
+    "email verification",
+    "seo"
+  ],
+  "license": "MIT",
+  "homepage": "https://api.meirra.com/developers",
+  "author": {
+    "name": "Meirra",
+    "email": "hello@meirra.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MeirraTeam/meirra-sdks.git",
+    "directory": "n8n"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/MeirraApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Meirra/Meirra.node.js",
+      "dist/nodes/Meirra/MeirraTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.4.4",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
