@@ -1,6 +1,6 @@
 {
   "name": "meirra-sdk",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "description": "The official TypeScript and JavaScript client for the Meirra API, generated from its OpenAPI.",
   "license": "MIT",
   "homepage": "https://api.meirra.com/developers",

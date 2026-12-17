@@ -2,7 +2,7 @@
 
 Meirra is a lead generation and SEO platform that finds, verifies and enriches business contacts and checks how websites rank and perform.
 
-An [n8n](https://n8n.io) community node for the Meirra API (contract 1.14.0): 19 operations and 2 polling triggers.
+An [n8n](https://n8n.io) community node for the Meirra API (contract 1.15.0): 19 operations and 2 polling triggers.
 
 ## Install
 

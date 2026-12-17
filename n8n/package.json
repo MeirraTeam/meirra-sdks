@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-meirra",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "description": "Meirra is a lead generation and SEO platform that finds, verifies and enriches business contacts and checks how websites rank and perform.",
   "keywords": [
     "n8n-community-node-package",
